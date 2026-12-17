@@ -88,6 +88,8 @@ Explorer`,secretFolder:"비밀 폴더",changeDesktopColor:`바탕화면 색
 <li>Press and hold one of the boxes until the color is saved.</li>
 </ol>
 <p>To use a saved color, click its box.</p>
+<p>Click the selected box once more to open the <b>Edit Colors</b> window where you clicked. Pick the hue and saturation in the gradient on the left and the luminosity in the bar on the right, or type the hue, saturation and luminosity or red, green and blue values into the number boxes. Click <b>OK</b> to change the box and the pen to that color, or <b>Cancel</b> or press ESC to leave everything as it was. While the window is open, you cannot click anything else or use shortcut keys.</p>
+<p>Saved colors stay after you reload or reopen the page.</p>
 
 <h3>Move image <img src="img/icon_move.png"></h3>
 <p>This tool moves the whole picture. Anything that goes outside the canvas is erased, so use it with care. If you erase something by mistake, click Undo <img src="img/icon_undo.png">.</p>
@@ -202,6 +204,8 @@ Explorer`,secretFolder:"비밀 폴더",changeDesktopColor:`바탕화면 색
 <li>保存先のボックスを長押しすると、その色が保存されます。</li>
 </ol>
 <p>保存した色は、ボックスを短くクリックして選択します。</p>
+<p>選択中のボックスをもう一度クリックすると、クリックした場所に<b>色の編集</b>ウィンドウが開きます。左のグラデーションで色合いと鮮やかさを、右のバーで明るさを選びます。数字の欄に色合い・鮮やかさ・明るさや赤・緑・青の値を直接入力することもできます。<b>OK</b>を押すとボックスとペンがその色に変わり、<b>キャンセル</b>かESCを押すと何も変わりません。ウィンドウが開いている間は、ほかの場所をクリックしたりショートカットキーを使ったりできません。</p>
+<p>保存した色は、ページを再読み込みしたり開き直したりしても残ります。</p>
 
 <h3>イメージ移動 <img src="img/icon_move.png"></h3>
 <p>描いた絵全体を動かすツールです。キャンバスの外に出た部分は消えるので注意してください。間違えて消してしまったときは、元に戻す <img src="img/icon_undo.png"> で復元できます。</p>
@@ -316,6 +320,8 @@ Explorer`,secretFolder:"비밀 폴더",changeDesktopColor:`바탕화면 색
 <li>원하는 상자를 길게 누르면 그 색이 저장됩니다.</li>
 </ol>
 <p>저장한 색은 상자를 짧게 눌러 선택합니다.</p>
+<p>선택한 상자를 한 번 더 누르면 누른 자리에 <b>색 편집</b> 창이 열립니다. 왼쪽 그라데이션에서 색상과 채도를, 오른쪽 막대에서 명도를 고르고, 숫자 칸에 색상·채도·명도나 빨강·녹색·파랑 값을 직접 넣을 수도 있습니다. <b>확인</b>을 누르면 상자와 펜이 그 색으로 바뀌고, <b>취소</b>나 ESC를 누르면 아무것도 바뀌지 않습니다. 창이 열려 있는 동안에는 다른 곳을 누르거나 단축키를 쓸 수 없습니다.</p>
+<p>저장한 색은 페이지를 새로 고치거나 다시 열어도 그대로 남아 있습니다.</p>
 
 <h3>이미지 이동 <img src="img/icon_move.png"></h3>
 <p>그려 놓은 그림 전체를 옮기는 도구입니다. 캔버스 밖으로 나간 부분은 지워지므로 주의해야 합니다. 실수로 지웠다면 실행 취소 <img src="img/icon_undo.png">로 되돌릴 수 있습니다.</p>
